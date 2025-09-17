@@ -1,0 +1,17 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 20px;
+  background: #003366;
+  color: #fff;
+}
+
+.header nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #fff;
+}
+
+.header nav a:hover {
+  text-decoration: underline;
+}

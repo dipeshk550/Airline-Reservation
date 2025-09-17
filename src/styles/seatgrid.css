@@ -1,0 +1,20 @@
+.seat-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 50px);
+  gap: 10px;
+  justify-content: center;
+  margin: 15px 0;
+}
+
+.seat {
+  background: #ccc;
+  padding: 10px;
+  text-align: center;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.seat.selected {
+  background: #0077cc;
+  color: #fff;
+}

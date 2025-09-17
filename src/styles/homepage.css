@@ -1,0 +1,15 @@
+.home {
+  text-align: center;
+}
+
+.search-form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin: 20px auto;
+}
+
+.search-form input, .search-form button {
+  margin: 5px 0;
+  padding: 8px;
+}
